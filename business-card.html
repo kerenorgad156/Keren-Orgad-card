@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Keren Orgad · CPA</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100dvh;
+      background: #0a0f1e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      padding: 24px 16px;
+    }
+
+    .card {
+      background: linear-gradient(160deg, #0f172a 0%, #1e3a5f 60%, #0f2744 100%);
+      border-radius: 20px;
+      padding: 36px 28px 32px;
+      width: 100%;
+      max-width: 360px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.06);
+    }
+
+    /* Top accent bar */
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #3b82f6, #60a5fa, #93c5fd);
+    }
+
+    /* Subtle radial glow */
+    .card::after {
+      content: '';
+      position: absolute;
+      top: -60px; right: -60px;
+      width: 200px; height: 200px;
+      background: radial-gradient(circle, rgba(59,130,246,0.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* ── Name block ── */
+    .name-block { margin-bottom: 24px; }
+
+    .name {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      color: #f8fafc;
+      line-height: 1.15;
+    }
+
+    .credential {
+      display: inline-block;
+      font-size: 11px;
+      color: #94a3b8;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-top: 5px;
+    }
+
+    .title {
+      margin-top: 10px;
+      font-size: 13.5px;
+      color: #93c5fd;
+      font-weight: 500;
+      line-height: 1.45;
+    }
+
+    /* ── QR code ── */
+    .qr-wrapper {
+      display: flex;
+      justify-content: center;
+      margin: 22px 0;
+    }
+
+    #qrcode {
+      background: #fff;
+      padding: 10px;
+      border-radius: 10px;
+      line-height: 0;
+    }
+
+    #qrcode img, #qrcode canvas {
+      border-radius: 4px;
+      display: block;
+    }
+
+    .qr-label {
+      text-align: center;
+      font-size: 10px;
+      color: #64748b;
+      letter-spacing: 0.5px;
+      margin-top: 7px;
+      text-transform: uppercase;
+    }
+
+    .qr-fallback {
+      font-size: 11px;
+      color: #64748b;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .qr-fallback a { color: #93c5fd; }
+
+    /* ── Contact ── */
+    .contact {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      margin-bottom: 22px;
+    }
+
+    .contact a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13.5px;
+      color: #cbd5e1;
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+
+    .contact a:hover { color: #f1f5f9; }
+
+    .contact-icon {
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+
+    /* ── Buttons ── */
+    .buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn {
+      flex: 1;
+      text-align: center;
+      padding: 11px 8px;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 0.15s, transform 0.1s;
+      cursor: pointer;
+      display: block;
+    }
+
+    .btn:active { transform: scale(0.97); }
+
+    .btn-primary {
+      background: #3b82f6;
+      color: #fff;
+    }
+
+    .btn-primary:hover { background: #2563eb; }
+
+    .btn-secondary {
+      background: rgba(255,255,255,0.08);
+      color: #93c5fd;
+      border: 1px solid rgba(148,163,184,0.2);
+    }
+
+    .btn-secondary:hover { background: rgba(255,255,255,0.13); }
+  </style>
+</head>
+<body>
+<div class="card">
+
+  <div class="name-block">
+    <h1 class="name">Keren Orgad</h1>
+    <span class="credential">CPA</span>
+    <p class="title">AI Finance Transformation Specialist</p>
+  </div>
+
+  <div class="qr-wrapper">
+    <div>
+      <div id="qrcode">
+        <noscript>
+          <p class="qr-fallback">Scan: <a href="PROFILE_URL">View Profile</a></p>
+        </noscript>
+      </div>
+      <p class="qr-label">Scan for full profile</p>
+    </div>
+  </div>
+
+  <div class="contact">
+    <a href="tel:+972543087888">
+      <span class="contact-icon">📱</span> 054-30-87-888
+    </a>
+    <a href="mailto:keren@org-finance.com">
+      <span class="contact-icon">✉️</span> keren@org-finance.com
+    </a>
+  </div>
+
+  <div class="buttons">
+    <a id="save-contact" class="btn btn-primary" download="Keren-Orgad.vcf">💾 Save Contact</a>
+    <a href="PROFILE_URL" class="btn btn-secondary" target="_blank" rel="noopener">👤 View Profile</a>
+  </div>
+
+</div>
+
+<script>
+  const PROFILE_URL = 'PLACEHOLDER_URL';
+
+  // ── QR Code ──────────────────────────────────────────
+  try {
+    new QRCode(document.getElementById('qrcode'), {
+      text: PROFILE_URL,
+      width: 120,
+      height: 120,
+      colorDark: '#000000',
+      colorLight: '#ffffff',
+      correctLevel: QRCode.CorrectLevel.H
+    });
+  } catch (e) {
+    document.getElementById('qrcode').innerHTML =
+      '<p class="qr-fallback">QR unavailable offline</p>';
+  }
+
+  // ── vCard download ────────────────────────────────────
+  const vcardLines = [
+    'BEGIN:VCARD',
+    'VERSION:3.0',
+    'FN:Keren Orgad',
+    'N:Orgad;Keren;;;',
+    'TITLE:AI Finance Transformation Specialist',
+    'TEL;TYPE=CELL:+972543087888',
+    'EMAIL:keren@org-finance.com',
+    'URL:' + PROFILE_URL,
+    'END:VCARD'
+  ];
+  const blob = new Blob([vcardLines.join('\r\n')], { type: 'text/vcard;charset=utf-8' });
+  document.getElementById('save-contact').href = URL.createObjectURL(blob);
+</script>
+</body>
+</html>
