@@ -1,0 +1,390 @@
+<!doctype html>
+<html dir="rtl" lang="he">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>קרן אורגד, רו"ח · מומחית AI לפיננסים</title>
+<meta name="description" content="אפיון, עיצוב ובנייה של סוכני AI למחלקות כספים בארגונים. קרן אורגד, רואת חשבון, כ-25 שנות נסיון בניהול כספים, סמנכ&quot;לית כספים לשעבר בחברת SAAS.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --ink:        #1A1A1A;
+    --ink-med:    #3A3A3A;
+    --ink-soft:   #6B6B6B;
+    --accent:     #1F4938;
+    --accent-hi:  #C9A871;
+    --rule:       #C9C9C9;
+    --rule-soft:  #E6E6E6;
+    --paper:      #FFFFFF;
+  }
+
+  *,*::before,*::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    background: var(--paper);
+    color: var(--ink);
+  }
+
+  body {
+    font-family: "Calibri", "Heebo", "Segoe UI", system-ui, -apple-system, sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 1.5;
+    direction: rtl;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  .page {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 56px 64px;
+    position: relative;
+  }
+
+  /* ============ Top accent strip ============ */
+  .top-strip {
+    height: 8px;
+    background: var(--accent);
+    margin-bottom: 36px;
+  }
+
+  /* ============ Header ============ */
+  .header {
+    display: grid;
+    grid-template-columns: 60fr 40fr;
+    align-items: end;
+    gap: 24px;
+    margin-bottom: 22px;
+  }
+  .name {
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 1.1;
+    letter-spacing: -.01em;
+    color: var(--ink);
+  }
+  .role {
+    font-style: italic;
+    font-weight: 400;
+    font-size: 18px;
+    color: var(--ink-med);
+    margin-top: 8px;
+  }
+  .contact {
+    text-align: left;
+    direction: ltr;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--ink);
+  }
+  .contact a:hover { color: var(--accent); }
+  .contact .linkedin {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: var(--accent);
+  }
+
+  /* ============ Double rule ============ */
+  .rule-double {
+    border-top: 2px solid var(--accent);
+    border-bottom: 1px solid var(--rule);
+    height: 6px;
+    margin-bottom: 38px;
+  }
+
+  /* ============ Tagline ============ */
+  .tagline {
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 1.35;
+    color: var(--ink);
+    margin-bottom: 34px;
+  }
+  .tagline .accent { color: var(--accent); }
+
+  /* ============ Bio ============ */
+  .bio {
+    font-size: 15.5px;
+    line-height: 1.7;
+    color: var(--ink);
+    text-align: justify;
+    text-justify: inter-word;
+    margin-bottom: 0;
+  }
+
+  /* ============ Section header ============ */
+  .section {
+    margin-top: 38px;
+  }
+  .sec-head {
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    align-items: baseline;
+    gap: 4px;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent);
+  }
+  .sec-num {
+    font-style: italic;
+    font-weight: 700;
+    color: var(--accent-hi);
+    font-size: 16px;
+  }
+  .sec-label {
+    font-weight: 700;
+    color: var(--accent);
+    font-size: 16px;
+    letter-spacing: .04em;
+  }
+
+  /* ============ Focus bullets ============ */
+  .focus {
+    list-style: none;
+  }
+  .focus li {
+    padding: 4px 0;
+    display: grid;
+    grid-template-columns: 22px 1fr;
+    gap: 8px;
+    align-items: baseline;
+    font-size: 15.5px;
+    line-height: 1.6;
+  }
+  .focus li::before {
+    content: "—";
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  /* ============ Agents directory ============ */
+  .directory {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 36px;
+    border-top: 1px solid var(--rule-soft);
+  }
+  .agent {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--rule-soft);
+  }
+  .agent .head {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .agent .ix {
+    font-style: italic;
+    font-weight: 700;
+    color: var(--accent-hi);
+    font-size: 13px;
+    flex-shrink: 0;
+  }
+  .agent h3 {
+    font-weight: 700;
+    color: var(--ink);
+    font-size: 17px;
+    line-height: 1.2;
+  }
+  .agent p {
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    text-align: justify;
+    text-justify: inter-word;
+  }
+
+  /* ============ Process row ============ */
+  .process {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+  }
+  .step {
+    padding: 14px 14px 6px;
+    border-top: 3px solid var(--accent);
+    border-inline-end: 1px solid var(--rule-soft);
+  }
+  .step:last-child { border-inline-end: none; }
+  .step .num {
+    font-style: italic;
+    font-weight: 700;
+    color: var(--accent-hi);
+    font-size: 18px;
+    margin-bottom: 6px;
+  }
+  .step .nm {
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--ink);
+  }
+
+  /* ============ Responsive ============ */
+  @media (max-width: 720px) {
+    .page { padding: 0 24px 48px; }
+    .header { grid-template-columns: 1fr; align-items: start; gap: 18px; }
+    .contact { text-align: right; direction: rtl; }
+    .name { font-size: 32px; }
+    .tagline { font-size: 18px; }
+    .directory { grid-template-columns: 1fr; column-gap: 0; }
+    .agent { padding: 12px 0; }
+    .process { grid-template-columns: 1fr 1fr; }
+    .step { border-inline-end: none; border-bottom: 1px solid var(--rule-soft); }
+    .step:last-child { border-bottom: none; }
+  }
+
+  /* ============ Print — fit to single A4 ============ */
+  @media print {
+    @page { size: A4; margin: 14mm 16mm; }
+    body { font-size: 10pt; }
+    .page { max-width: none; padding: 0; }
+    .top-strip { margin-bottom: 14pt; }
+    .header { margin-bottom: 8pt; }
+    .name { font-size: 22pt; }
+    .role { font-size: 11pt; }
+    .contact { font-size: 10.5pt; }
+    .rule-double { margin-bottom: 14pt; }
+    .tagline { font-size: 13pt; margin-bottom: 12pt; }
+    .bio { font-size: 9.5pt; line-height: 1.55; }
+    .section { margin-top: 14pt; }
+    .sec-head { margin-bottom: 8pt; padding-bottom: 4pt; }
+    .focus li { font-size: 9.5pt; padding: 1.5pt 0; }
+    .agent { padding: 6pt 0; }
+    .agent h3 { font-size: 10pt; }
+    .agent p { font-size: 8.5pt; line-height: 1.45; }
+    .step { padding: 8pt 8pt 4pt; }
+  }
+
+  ::selection { background: var(--accent); color: #fff; }
+</style>
+</head>
+
+<body>
+<div class="page">
+
+  <div class="top-strip"></div>
+
+  <header class="header">
+    <div>
+      <div class="name">קרן אורגד, רו"ח</div>
+      <div class="role">מומחית AI לפיננסים</div>
+    </div>
+    <div class="contact">
+      <a href="tel:+972543087888">054-30-87-888</a><br>
+      <a href="mailto:keren@org-finance.com">keren@org-finance.com</a><br>
+      <a class="linkedin" href="https://www.linkedin.com/in/keren-orgad-8a3684b/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </header>
+
+  <div class="rule-double"></div>
+
+  <p class="tagline">
+    אפיון, עיצוב ובנייה של <span class="accent">סוכני AI</span> למחלקות כספים בארגונים.
+  </p>
+
+  <p class="bio">
+    רואת חשבון, בעלת כ-25 שנות נסיון בתפקידי ניהול בעולמות הכספים, מתוכן עשור כסמנכ"לית כספים בחברת SAAS,
+    כולל ליווי תהליך מכירה, גיוסי הון ובנייה של פונקציית הפיננסים בארגון.
+    עוסקת באפיון, בנייה והקמה של סוכני AI המתחברים למערכות הליבה של הארגון ומבצעים את העבודה האנליטית והניהולית
+    של מחלקת הכספים, ובה: ניהול הגביה, ניהול תזרים המזומנים, עריכת תחזיות פיננסיות, ניתוח ובקרות,
+    זיהוי חריגים והצפת התראות, הצגת המלצות ודיווחים תקופתיים.
+  </p>
+
+  <!-- ========== Section i ========== -->
+  <section class="section">
+    <div class="sec-head">
+      <span class="sec-num">i.</span>
+      <span class="sec-label">תחומי עיסוק</span>
+    </div>
+    <ul class="focus">
+      <li><span>אפיון ועיצוב סוכני AI לפי אופי הארגון, מערכותיו והשפה המקצועית שלו</span></li>
+      <li><span>בנייה ופריסה של סוכנים מקומיים המחוברים ל-ERP, לקבצי הארגון ולמקורות מידע חיצוניים</span></li>
+      <li><span>פיתוח שכבת BI אנליטית מעל המערכות הקיימות, וניהול שכבת שיח בשפה טבעית</span></li>
+      <li><span>ייעוץ ל-CFO ולהנהלות בנושאי שילוב AI במחלקת הכספים ובתהליכי קבלת ההחלטות</span></li>
+      <li><span>הדרכת צוותי כספים לעבודה שוטפת עם כלי AI</span></li>
+    </ul>
+  </section>
+
+  <!-- ========== Section ii ========== -->
+  <section class="section">
+    <div class="sec-head">
+      <span class="sec-num">ii.</span>
+      <span class="sec-label">קטלוג סוכני AI</span>
+    </div>
+    <div class="directory">
+
+      <div class="agent">
+        <div class="head"><span class="ix">01 ·</span><h3>תזרים מזומנים</h3></div>
+        <p>תחזית מתגלגלת 3-6 חודשים, התראה מוקדמת על חודשי גירעון, והצגת המלצות פעולה.</p>
+      </div>
+      <div class="agent">
+        <div class="head"><span class="ix">02 ·</span><h3>גביה</h3></div>
+        <p>דירוג חובות, הכנת טיוטות מיילים ושליחתם, ניתוח מענה הלקוח וביצוע מעקב עד לקבלת התשלום.</p>
+      </div>
+
+      <div class="agent">
+        <div class="head"><span class="ix">03 ·</span><h3>בקרה תקציבית</h3></div>
+        <p>השוואת עלויות בפועל לתקציב, ניתוח חריגות, תחזית חריגות עתידיות על פי קצב הוצאות בפועל.</p>
+      </div>
+      <div class="agent">
+        <div class="head"><span class="ix">04 ·</span><h3>ניתוח הוצאות</h3></div>
+        <p>השוואת תקופות, זיהוי חריגות ואנומליות, איתור כפילויות וחוסרים, ואיתור סיכונים „שקטים".</p>
+      </div>
+
+      <div class="agent">
+        <div class="head"><span class="ix">05 ·</span><h3>דוחות הנהלה</h3></div>
+        <p>סיכום ניהולי בשפה עסקית, מצגת חודשית להנהלה.</p>
+      </div>
+      <div class="agent">
+        <div class="head"><span class="ix">06 ·</span><h3>תוכנית פיננסית</h3></div>
+        <p>תחזית פיננסית במודל רב שנתי, הצגת תרחישים על פי פרמטרים משתנים.</p>
+      </div>
+
+      <div class="agent">
+        <div class="head"><span class="ix">07 ·</span><h3>בקרת שכר</h3></div>
+        <p>בקרת ריצת שכר, השוואות חודשיות, זיהוי חריגות, בדיקת נקודות זיכוי ושעות מדווחות.</p>
+      </div>
+      <div class="agent">
+        <div class="head"><span class="ix">08 ·</span><h3>ניתוח רווחיות</h3></div>
+        <p>רווחיות לפי לקוח, מוצר, פרויקט; זיהוי מפסידים והמלצות להעלאת מחיר.</p>
+      </div>
+
+      <div class="agent">
+        <div class="head"><span class="ix">09 ·</span><h3>חוזים והסכמים</h3></div>
+        <p>ניתוח והשוואת הסכמים, זיהוי חריגים וסעיפים „מסוכנים", הצעת המלצות לשיפור.</p>
+      </div>
+      <div class="agent">
+        <div class="head"><span class="ix">10 ·</span><h3>CFO Copilot</h3></div>
+        <p>ניהול שכבת שיח מעל הנתונים וסט הסוכנים — תשובה מיידית לכל שאלה ניהולית.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== Section iii ========== -->
+  <section class="section">
+    <div class="sec-head">
+      <span class="sec-num">iii.</span>
+      <span class="sec-label">תהליך עבודה</span>
+    </div>
+    <div class="process">
+      <div class="step"><div class="num">01</div><div class="nm">אפיון ראשוני</div></div>
+      <div class="step"><div class="num">02</div><div class="nm">מיפוי דאטה</div></div>
+      <div class="step"><div class="num">03</div><div class="nm">בניית הסוכן</div></div>
+      <div class="step"><div class="num">04</div><div class="nm">אינטגרציה</div></div>
+      <div class="step"><div class="num">05</div><div class="nm">הדרכת צוות</div></div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
